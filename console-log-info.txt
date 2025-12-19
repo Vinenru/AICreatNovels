@@ -1,0 +1,14 @@
+请在浏览器中打开 http://localhost:3002/ 并按 F12 打开开发者工具，切换到 Console 标签页，然后刷新页面，查看以下日志信息：
+
+1. 用户认证状态：User authentication status: true/false
+2. 用户对象结构：User object: {...}
+3. 找到的用户ID字段：Found userId: xxx 或 Found id: xxx 或 Found user_id: xxx
+4. 添加到API请求的参数：Added user ID filters to params: {...}
+5. 最终API请求参数：Final params before API call: {...}
+
+如果看到这些日志，说明修改已经生效。这些修改尝试：
+1. 在组件挂载时先获取最新的用户信息
+2. 尝试使用多种用户ID字段名（userId、id、user_id）
+3. 同时使用多种参数名传递用户ID（userId、authorId、user_id）
+
+请将控制台日志的截图或内容发送给我，以便进一步分析问题。
